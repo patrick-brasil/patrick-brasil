@@ -4,6 +4,8 @@ I build AI systems that do real work. I'm a Valencia College student in Central 
 
 I'm looking for early access to new AI models, startup programs, hackathons and grants.
 
+**[Portfolio and one-minute video](https://patrickbrasil.netlify.app)** | [LinkedIn](https://www.linkedin.com/in/patrick-brasil-9480493b3)
+
 ## What I built
 
 The code for these projects is private. Each link explains how the project works, what is proven and what is not.
